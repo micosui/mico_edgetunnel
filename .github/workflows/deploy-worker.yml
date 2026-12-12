@@ -53,7 +53,7 @@ jobs:
           cat << 'EOF' > wrangler.toml
           name = "eeddgg"
           main = "_worker.js"
-          compatibility_date = "2026-11-24 19:46:56"
+          compatibility_date = "2026-11-24"
           keep_vars = true
           workers_dev = true
           preview_urls = true
