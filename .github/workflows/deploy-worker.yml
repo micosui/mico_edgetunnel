@@ -1,4 +1,4 @@
-name: Deploy to Cloudflare Workers
+name: Deploy to CF Workers
 
 on:
   workflow_run:
