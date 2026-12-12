@@ -1,4 +1,4 @@
-name = "suiedgetunel"
+name = "cfback"
 main = "_worker.js"
 compatibility_date = "2026-11-24"
 keep_vars = true
