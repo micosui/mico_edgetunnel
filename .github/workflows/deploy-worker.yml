@@ -51,7 +51,7 @@ jobs:
         if: steps.check_interval.outputs.should_deploy == 'true'
         run: |
           cat << 'EOF' > wrangler.toml
-          name = "sui_edget_tunel"
+          name = "suiedgetunel"
           main = "_worker.js"
           compatibility_date = "2026-12-10"
           keep_vars = true
