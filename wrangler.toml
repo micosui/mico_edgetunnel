@@ -1,13 +1,13 @@
-name = "cfback"
+name = "mico-123"
 main = "_worker.js"
 compatibility_date = "2026-11-24"
 keep_vars = true
-workers_dev = false
+workers_dev = true
 preview_urls = false
 
 [[kv_namespaces]]
 binding = "KV"
-id = "c3f0d37f424c487cac3a86327f88b737"
+id = "95d07d05033b45aaa6eb378e7c1b243d"
 
 [observability]
 enabled = true
