@@ -51,7 +51,7 @@ jobs:
         if: steps.check_interval.outputs.should_deploy == 'true'
         run: |
           cat << 'EOF' > wrangler.toml
-          name = "eeddgg"
+          name = "edgt"
           main = "_worker.js"
           compatibility_date = "2026-11-24"
           keep_vars = true
