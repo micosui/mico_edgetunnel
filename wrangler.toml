@@ -1,4 +1,4 @@
-name = "sui_edget_tunel"
+name = "suiedgetunel"
 main = "_worker.js"
 compatibility_date = "2026-12-10"
 keep_vars = true
