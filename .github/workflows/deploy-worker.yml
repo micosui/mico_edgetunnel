@@ -51,12 +51,12 @@ jobs:
         if: steps.check_interval.outputs.should_deploy == 'true'
         run: |
           cat << 'EOF' > wrangler.toml
-          name = "mico-123"
+          name = "eeddgg"
           main = "_worker.js"
-          compatibility_date = "2026-11-24"
+          compatibility_date = "2026-11-24 19:46:56"
           keep_vars = true
           workers_dev = true
-          preview_urls = false
+          preview_urls = true
 
           [[kv_namespaces]]
           binding = "KV"
