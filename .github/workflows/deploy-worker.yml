@@ -51,7 +51,7 @@ jobs:
         if: steps.check_interval.outputs.should_deploy == 'true'
         run: |
           cat << 'EOF' > wrangler.toml
-          name = "edgtunel-mico"
+          name = "sui_edget_tunel"
           main = "_worker.js"
           compatibility_date = "2026-12-10"
           keep_vars = true
@@ -60,7 +60,7 @@ jobs:
 
           [[kv_namespaces]]
           binding = "KV"
-          id = "6d22a35ae09e425fbe46053dbb39f85e"
+          id = "c3f0d37f424c487cac3a86327f88b737"
 
           [observability]
           enabled = true
